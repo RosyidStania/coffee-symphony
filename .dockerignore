@@ -1,0 +1,22 @@
+# Mengabaikan folder dan file log
+node_modules
+dist
+dist-ssr
+npm-debug.log
+yarn-error.log
+
+# Mengabaikan file environment lokal (karena environment production akan diatur di dashboard Helipod)
+.env
+.env.*
+
+# Mengabaikan file terkait Git dan Docker itu sendiri
+.git
+.gitignore
+.dockerignore
+Dockerfile
+
+# Mengabaikan file dokumentasi dan editor
+README.md
+.vscode
+.idea
+.DS_Store
